@@ -27,7 +27,7 @@ WASM web app
 
 Fork
 
-* [libui-ng](https://github.com/kojix2/libui-ng) ☆15
+* [libui-ng](https://github.com/kojix2/libui-ng) ☆16
 
 </td><td valign="top">
 
