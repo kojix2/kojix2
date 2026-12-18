@@ -110,7 +110,7 @@ Crystal
 
 Nanopore
 
-* [grpc.cr](https://github.com/kojix2/grpc) ☆5
+* [grpc.cr](https://github.com/kojix2/grpc) ☆6
 * [proto.cr](https://github.com/kojix2/proto) ☆1
 * [minknow.cr](https://github.com/kojix2/minknow) ☆0
 * [minknow-tui](https://github.com/kojix2/minknow-tui) ☆0
